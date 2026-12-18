@@ -11,6 +11,9 @@ This account is where I publish the working parts of that overlap: the Claude sk
 **[claude-skills-for-marketers](https://github.com/joliesme/claude-skills-for-marketers)**
 Installable Claude skills generalised from the ones I use daily: a brand context template so Claude stops asking you the same questions, a campaign influence reporting methodology, and a spec-first app build framework.
 
+**[prompt-library-for-the-year](https://github.com/joliesme/prompt-library-year-end)**
+I made this for fun, for anyone who wants a little year-end roast before turning on their out-of-office reply. Please take your actual performance review a bit more seriously than this one. Visit the website here: [https://joliesme.github.io/prompt-library-year-end/](https://joliesme.github.io/prompt-library-year-end/)
+
 **[honest-b2b-attribution](https://github.com/joliesme/honest-b2b-attribution)**
 How I report campaign influence without overclaiming. Vocabulary, funnel definitions, fuzzy matching logic, and the framing that keeps sales and finance in the room.
 
